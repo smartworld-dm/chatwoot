@@ -28,7 +28,6 @@ master.key
 *.rdb
 
 # Ignore env files
-.env
 
 public/uploads
 public/packs*
@@ -40,7 +39,6 @@ public/packs*
 .jest-cache
 
 #VS Code files
-.vscode
 
 # ignore jetbrains IDE files
 .idea
@@ -63,3 +61,4 @@ test/cypress/videos/*
 
 /config/master.key
 /config/*.enc
+config.bat
